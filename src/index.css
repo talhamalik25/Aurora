@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* ===== AURORE — Custom Theme ===== */
+@theme {
+  --color-bg-primary: #0E0B08;
+  --color-bg-card: #161210;
+  --color-bg-card-hover: #1c1814;
+  --color-gold: #C9A96E;
+  --color-gold-light: #d4b87e;
+  --color-cream: #F5F0E8;
+  --color-dark: #1A1612;
+  --color-muted: #6B5E4E;
+  --color-muted-light: #8a7d6d;
+
+  --font-heading: 'Cormorant Garamond', 'Georgia', serif;
+  --font-body: 'Jost', 'Helvetica Neue', sans-serif;
+}
+
+
+
+
+
